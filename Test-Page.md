@@ -3,7 +3,8 @@
 ## Table of Contents
 1. [Bird Table](#Table)
 2. [Bird Picture](#Bird-Picture)
-3. [Contact](#Contact)
+3. [Bird Video](#Bird-Video)
+4. [Contact](#Contact)
 
 ### Bird Table
 | Bird 1 | Bird 2| Bird 3 |
