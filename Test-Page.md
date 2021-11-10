@@ -12,11 +12,12 @@
 
 
 ### Bird Picture
-Here's a small orange bird.
+Here's a picture of a small orange bird.
 
 ![this is a bird](https://github.com/rnosker1107/Intro_to_Software_Documentation/blob/main/rufous-5111260_640.jpg)
 
 ### Bird Video
+Here's a video of birds.
 
 <div align="left"> 
 	<a href="https://www.youtube.com/watch?v=8WaTd3z8sHE"> 
@@ -27,4 +28,4 @@ Here's a small orange bird.
 
 
 ### Contact
-For more pictures of birds, contact: [robert.nosker@etu.unistra.fr](mailto:robert.nosker@etu.unistra.fr)
+For more birds, contact: [robert.nosker@etu.unistra.fr](mailto:robert.nosker@etu.unistra.fr)
