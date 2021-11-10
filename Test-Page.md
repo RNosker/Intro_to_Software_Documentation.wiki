@@ -9,7 +9,7 @@
 ### Bird Table
 | Bird 1 | Bird 2| Bird 3 |
 --- | --- | ---
-| Sample Text | Sample Text | Sample Text |
+| Some text about bird 1 | Some text about bird 2 | Some text about bird 3 |
 
 
 ### Bird Picture
