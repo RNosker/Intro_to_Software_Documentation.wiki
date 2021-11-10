@@ -20,7 +20,7 @@ Here's a small orange bird.
 
 <div align="left"> 
 	<a href="https://www.youtube.com/watch?v=8WaTd3z8sHE"> 
-		<img src="https://img.youtube.com/watch?v=8WaTd3z8sHE/0.jpg" style="width:100%;"> 
+		<img src="https://img.youtube.com/8WaTd3z8sHE/0.jpg" style="width:100%;"> 
 	</a> 
 </div>
 
