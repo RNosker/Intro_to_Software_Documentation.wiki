@@ -10,4 +10,4 @@ The Calendar application allows you to:
 4. Add notes 
 
 ### Example
-_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
+[sample screenshot]
