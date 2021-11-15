@@ -18,4 +18,4 @@ Open the Calendar application.
 ### Result
 The event will appear as a dot on the specified date in your calendar. 
 ### Example
-_In this section example on performing the steps to achieve the expected result._
+https://github.com/RNosker/Intro_to_Software_Documentation/blob/main/How%20to%20Add%20an%20Event.png
