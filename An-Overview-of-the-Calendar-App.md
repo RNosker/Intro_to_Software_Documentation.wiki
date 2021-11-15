@@ -10,4 +10,6 @@ The Calendar application allows you to:
 4. Add notes 
 
 ### Example
-[sample screenshot]
+Calendar Overview
+
+![Calendar Overview](https://github.com/RNosker/Intro_to_Software_Documentation/blob/main/Calendar%20Overview.png)
