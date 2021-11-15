@@ -13,8 +13,9 @@ Open the Calendar application.
 3. Add a location for your event in the location area.
 4. Touch 'Starts' to add a date and start time
 5. Touch 'Ends' to add an end date and end time.
+6. Touch 'Add' once the desired information is added. 
 
 ### Result
-The event will appear as a dot underneath the date in your calendar. 
+The event will appear as a dot on the specified date in your calendar. 
 ### Example
 _In this section example on performing the steps to achieve the expected result._
